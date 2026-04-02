@@ -1,0 +1,6 @@
+/**
+ * @file index.css
+ * @description Root CSS entry — imports global styles.
+ */
+
+@import './styles/globals.css';

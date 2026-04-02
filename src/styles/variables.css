@@ -1,0 +1,56 @@
+/**
+ * @file styles/variables.css
+ * @description CSS custom properties (design tokens) for the finance dashboard theme.
+ * Cool grays, navy primary, green income, rose expense.
+ */
+
+:root {
+  /* ── Core palette ── */
+  --paper: #F8F9FC;
+  --paper2: #F1F3F9;
+  --ink: #0F172A;
+  --ink2: #64748B;
+  --primary: #3B52E5;
+  --primary-glow: rgba(59, 82, 229, 0.15);
+  --primary-soft: rgba(59, 82, 229, 0.08);
+  --secondary: #F59E0B;
+  --glass: rgba(248, 249, 252, 0.80);
+  --surface: rgba(15, 23, 42, 0.03);
+  --border: rgba(15, 23, 42, 0.08);
+
+  /* ── Semantic ── */
+  --color-income: #059669;
+  --color-income-soft: rgba(5, 150, 105, 0.08);
+  --color-expense: #E11D48;
+  --color-expense-soft: rgba(225, 29, 72, 0.08);
+
+  /* ── Legacy aliases (consumed by components via var()) ── */
+  --red: var(--primary);
+  --red-glow: var(--primary-glow);
+  --gold: var(--secondary);
+
+  /* ── Shadows ── */
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-card-hover: 0 10px 25px rgba(59, 82, 229, 0.10);
+  --shadow-elevated: 0 20px 50px rgba(15, 23, 42, 0.10);
+
+  /* ── Transitions ── */
+  --ease-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+
+  /* ── Spacing scale ── */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+
+  /* ── Layout ── */
+  --sidebar-width: 260px;
+  --header-height: 64px;
+  --max-content-width: 1400px;
+}
